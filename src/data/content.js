@@ -7,8 +7,10 @@ export const profile = {
   summary: 'I work with data to find the signal inside the noise — cleaning, modelling and translating information into clear visual stories that support better decisions.',
   intro: 'Making data\nspeak clearly.',
   location: 'India',
+  image: '/kpimg.png',
   linkedin: '',
-  github: ''
+  github: 'https://github.com/krushnadaspatil2004-kap',
+  resumeUrl: 'https://drive.google.com/file/d/1LU_kdo2iGN9AdmfO28I4VEx8RYX6PU01/view?usp=drive_link'
 };
 
 export const projects = [
@@ -20,8 +22,10 @@ export const projects = [
     approach: 'Modelled five related tables and developed DAX measures for length of stay, admissions, refusals, satisfaction and staff attendance.',
     outcome: 'A consolidated operational view to track admission, refusal and satisfaction trends and identify capacity gaps and service-level bottlenecks.',
     tools: ['Power BI', 'DAX', 'Data Modeling'],
-    facts: [{value:'5',label:'Table data model'}, {value:'9',label:'DAX measures'}, {value:'3',label:'Operational themes'}],
-    visual: 'hospital'
+    facts: [{ value: '5', label: 'Table data model' }, { value: '9', label: 'DAX measures' }, { value: '3', label: 'Operational themes' }],
+    visual: 'hospital',
+    image: '/projects/hospital-dashboard.jpg',
+    repoUrl: 'https://github.com/krushnadaspatil2004-kap/Hospital-Beds-Management-Dashboard'
   },
   {
     number: '02', slug: 'airline-profitability', title: 'Airline Route\nProfitability', shortTitle: 'Airline Route Profitability Dashboard',
@@ -31,8 +35,10 @@ export const projects = [
     approach: 'Prepared flight data with Python, NumPy and Pandas, then built seven DAX KPI measures and time intelligence around a Date table.',
     outcome: 'Seven visuals and six slicers help rank the most and least profitable routes across aircraft type, demand and season.',
     tools: ['Python', 'NumPy', 'Pandas', 'Matplotlib', 'Power BI', 'DAX'],
-    facts: [{value:'7',label:'DAX KPI measures'}, {value:'7',label:'Visuals'}, {value:'6',label:'Slicers'}],
-    visual: 'airline'
+    facts: [{ value: '7', label: 'DAX KPI measures' }, { value: '7', label: 'Visuals' }, { value: '6', label: 'Slicers' }],
+    visual: 'airline',
+    image: '/projects/airline-dashboard.jpg',
+    repoUrl: 'https://github.com/krushnadaspatil2004-kap/Airline-Route-Profitability-'
   },
   {
     number: '03', slug: 'hr-attrition', title: 'HR Workforce &\nAttrition Analysis', shortTitle: 'HR Workforce & Attrition Analysis Dashboard',
@@ -42,8 +48,10 @@ export const projects = [
     approach: 'Used Python, NumPy, Pandas, Matplotlib and Seaborn alongside Power BI and DAX to structure the analysis and define workforce KPIs.',
     outcome: 'Six KPI cards, six breakdown charts and eight slicers help pinpoint high-turnover groups, including patterns associated with overtime.',
     tools: ['Python', 'NumPy', 'Pandas', 'Matplotlib', 'Seaborn', 'Power BI', 'DAX'],
-    facts: [{value:'6',label:'KPI cards'}, {value:'6',label:'Breakdown charts'}, {value:'8',label:'Slicers'}],
-    visual: 'workforce'
+    facts: [{ value: '6', label: 'KPI cards' }, { value: '6', label: 'Breakdown charts' }, { value: '8', label: 'Slicers' }],
+    visual: 'workforce',
+    image: '/projects/hr-dashboard.jpg',
+    repoUrl: 'https://github.com/krushnadaspatil2004-kap/HR-Workforce-Attrition-Analysis'
   }
 ];
 

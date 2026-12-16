@@ -6,8 +6,15 @@ function Metric({ label, value, detail }) {
   return <div className="metric"><span>{label}</span><strong>{value}</strong><small>{detail}</small></div>;
 }
 
-export default function ProjectVisual({ type, compact = false }) {
-  const title = type === 'hospital' ? 'Capacity overview' : type === 'airline' ? 'Route performance' : 'Workforce overview';
+export default function ProjectVisual({ type, image, title: customTitle, compact = false }) {
+  const title = customTitle || (type === 'hospital' ? 'Capacity overview' : type === 'airline' ? 'Route performance' : 'Workforce overview');
+  if (image) {
+    return (
+      <div className={`project-visual project-visual-shot ${type} ${compact ? 'is-compact' : ''}`}>
+        <img src={image} alt={`${title} dashboard screenshot`} loading={compact ? 'lazy' : 'eager'} />
+      </div>
+    );
+  }
   return (
     <div className={`project-visual ${type} ${compact ? 'is-compact' : ''}`} aria-label={`${title} illustrative dashboard preview`}>
       <div className="visual-top"><span className="visual-dot"/><span className="visual-dot"/><span className="visual-dot"/><span className="visual-name">FIELD NOTES / DATA STUDY</span><span className="visual-period">2026</span></div>

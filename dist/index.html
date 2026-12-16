@@ -6,11 +6,22 @@
     <meta name="theme-color" content="#f3f0e8" />
     <meta name="description" content="Krushnadas Ashok Patil — Data Analyst. Turning raw data into clear, useful decisions through Python, SQL, Excel, Power BI and Tableau." />
     <title>Krushnadas Patil — Data Analyst</title>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var theme = saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+          document.documentElement.dataset.theme = theme;
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', theme === 'dark' ? '#161512' : '#f3f0e8');
+        } catch (e) {}
+      })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
-    <script type="module" crossorigin src="/assets/index-Cts8Xel0.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-CONAp2W3.css">
+    <script type="module" crossorigin src="/assets/index-Du_syG5z.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CJtbZO91.css">
   </head>
   <body>
     <div id="root"></div>
